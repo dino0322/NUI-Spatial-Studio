@@ -16,3 +16,9 @@ desktop/release/
 *.ply
 *.npz
 *.zip
+
+.venv/
+runs/
+checkpoints/
+data/
+frontend/public/mediapipe/

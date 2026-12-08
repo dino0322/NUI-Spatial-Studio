@@ -5,7 +5,7 @@ const path=require('node:path');
 const crypto=require('node:crypto');
 const {sameOrigin,allowCamera}=require('./security.cjs');
 let win,backend,origin='',quitting=false,logStream,backendClosed=true;
-const runtime=JSON.parse(fs.readFileSync(path.join(__dirname,'runtime.json'),'utf8'));
+const runtime=require('./runtime.cjs').resolveRuntime(JSON.parse(fs.readFileSync(path.join(__dirname,'runtime.json'),'utf8')));
 const project=process.env.NUI_PROJECT_ROOT||runtime.projectRoot;
 const python=process.env.NUI_PYTHON||runtime.python;
 app.setName('NUI Spatial Studio');
@@ -14,7 +14,7 @@ if(!app.requestSingleInstanceLock()){app.quit();}else{
  app.whenReady().then(start).catch(fail);
 }
 function stopBackend(){if(backend&& !backendClosed){try{process.kill(-backend.pid,'SIGTERM');}catch{backend.kill('SIGTERM');}}}
-function fail(error){if(quitting)return;dialog.showErrorBox('NUI Spatial Studio를 시작할 수 없습니다',`${error.message}\n\n프로젝트와 cvmax26 환경을 확인해주세요.`);app.quit();}
+function fail(error){if(quitting)return;dialog.showErrorBox('NUI Spatial Studio를 시작할 수 없습니다',`${error.message}\n\n프로젝트와 Python 환경을 확인해주세요.`);app.quit();}
 async function start(){
  if(!fs.existsSync(python)||!fs.existsSync(path.join(project,'backend/main.py'))||!fs.existsSync(path.join(project,'frontend/dist/index.html')))throw Error('실행 환경 또는 앱 리소스를 찾을 수 없습니다.');
  Menu.setApplicationMenu(Menu.buildFromTemplate([

@@ -2,7 +2,7 @@
 set -euo pipefail
 PROJECT_ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 cd "$PROJECT_ROOT"
-NUI_PYTHON="${NUI_PYTHON:-/opt/homebrew/anaconda3/envs/cvmax26/bin/python}"
+source "$PROJECT_ROOT/scripts/python_env.sh"
 mode="${1:-help}"; if [[ $# -gt 0 ]]; then shift; fi
 DATA="$PROJECT_ROOT/data/multiview/pilot-v2"
 OUTPUT="$PROJECT_ROOT/checkpoints/spatial-completion-v2"

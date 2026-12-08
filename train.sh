@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# Existing cvmax26 only. Run from any working directory.
+# Use the selected Python environment. Run from any working directory.
 set -euo pipefail
 PROJECT_ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 cd "$PROJECT_ROOT"
-NUI_PYTHON="${NUI_PYTHON:-/opt/homebrew/anaconda3/envs/cvmax26/bin/python}"
+source "$PROJECT_ROOT/scripts/python_env.sh"
 if [[ ! -x "$NUI_PYTHON" ]]; then
-  echo "cvmax26 Python을 찾을 수 없습니다: $NUI_PYTHON" >&2
+  echo "선택한 Python 환경 Python을 찾을 수 없습니다: $NUI_PYTHON" >&2
   exit 1
 fi
 export PYTHONUNBUFFERED=1
@@ -24,7 +24,7 @@ case "$mode" in
   help|-h|--help)
     cat <<'USAGE'
 사용법: ./train.sh <명령> [Python 학습 옵션]
-  check                    cvmax26 및 MPS/CUDA 확인
+  check                    선택한 Python 환경 및 MPS/CUDA 확인
   auth-check               다운로드와 동일한 환경에서 HF 로그인 확인
   download                 기존 HF 로그인으로 누락 모델/데이터 다운로드
   prepare                  공개 데이터 자동 선별 및 split 생성

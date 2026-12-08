@@ -3,7 +3,7 @@
 set -euo pipefail
 PROJECT_ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 cd "$PROJECT_ROOT"
-NUI_PYTHON="${NUI_PYTHON:-/opt/homebrew/anaconda3/envs/cvmax26/bin/python}"
+source "$PROJECT_ROOT/scripts/python_env.sh"
 mode="${1:-help}"
 if [[ $# -gt 0 ]]; then shift; fi
 case "$mode" in
@@ -12,7 +12,7 @@ case "$mode" in
 사용법: ./train_spatial.sh <명령>
   check       다중 시점 manifest, 파일, 기하·분할·상대 pose 검사
   plan        데이터 검사 후 공간 보완 학습 설계/준비 상태 출력
-  tools       보정 도구를 프로젝트 .cache에 설치 (cvmax26 자체 변경 없음)
+  tools       보정 도구를 프로젝트 .cache에 설치 (선택한 Python 환경 자체 변경 없음)
   prepare     받은 ETH3D/Hypersim 보정·정합성 검사 및 pilot 분할 재생성
   smoke       경량 RGB-D 모델 5-step 학습/검증
   full        공간 보완 pilot 1000-step 학습
