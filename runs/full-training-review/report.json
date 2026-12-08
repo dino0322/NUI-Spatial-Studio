@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-07",
+  "completed_optimizer_steps": 1500,
+  "recorded_step_count": 1500,
+  "all_loss_finite": true,
+  "last_step_loss": 0.08271513134241104,
+  "first_100_mean_loss": 0.14849927250295877,
+  "last_100_mean_loss": 0.14159060057252645,
+  "tensor_count": 256,
+  "parameter_count": 1594368,
+  "all_weights_finite": true,
+  "all_weights_nonzero": true,
+  "final_sha256": "c3ce7fa267d2c21d09612e78d20f2a7acaa286c2509519943793f1a3b6b270ec",
+  "matches_checkpoint_1500": true,
+  "checkpoints": [
+    250,
+    500,
+    750,
+    1000,
+    1250,
+    1500
+  ],
+  "tensorboard_images": [
+    {
+      "tag": "validation",
+      "step": 0,
+      "path": "runs/full-training-review/1796578209-validation-0-step-0.png"
+    },
+    {
+      "tag": "validation",
+      "step": 1,
+      "path": "runs/full-training-review/1796578209-validation-1-step-1.png"
+    },
+    {
+      "tag": "validation",
+      "step": 2,
+      "path": "runs/full-training-review/1796578209-validation-2-step-2.png"
+    },
+    {
+      "tag": "validation",
+      "step": 3,
+      "path": "runs/full-training-review/1796578209-validation-3-step-3.png"
+    },
+    {
+      "tag": "validation",
+      "step": 4,
+      "path": "runs/full-training-review/1796578209-validation-4-step-4.png"
+    },
+    {
+      "tag": "test",
+      "step": 4,
+      "path": "runs/full-training-review/1796578209-test-0-step-4.png"
+    }
+  ],
+  "final_reload_generation_evidence": true,
+  "resumed_text_log_empty": true,
+  "limitations": "Completion and final reload generation verified from TensorBoard events and saved tensors. Best checkpoint selection and held-out comparison are not yet complete.",
+  "fresh_reload": {
+    "device": "mps",
+    "adapter_scale": 0.8,
+    "steps": 30,
+    "seed": 42,
+    "size": [
+      512,
+      512
+    ],
+    "seconds": 21.558430000033695,
+    "nsfw_content_detected": [
+      false
+    ],
+    "loaded_adapters": [
+      "trained"
+    ],
+    "output": "runs/full-training-review/fresh-reload-sample.png"
+  }
+}

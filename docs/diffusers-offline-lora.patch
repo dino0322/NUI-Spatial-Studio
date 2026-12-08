@@ -1,0 +1,13 @@
+diff --git a/examples/text_to_image/train_text_to_image_lora.py b/examples/text_to_image/train_text_to_image_lora.py
+index 1c77792..93cff42 100644
+--- a/examples/text_to_image/train_text_to_image_lora.py
++++ b/examples/text_to_image/train_text_to_image_lora.py
+@@ -952,7 +952,7 @@ def main():
+             )
+ 
+             # load attention processors
+-            pipeline.load_lora_weights(args.output_dir)
++            pipeline.load_lora_weights(args.output_dir, weight_name="pytorch_lora_weights.safetensors")
+ 
+             # run inference
+             images = log_validation(pipeline, args, accelerator, epoch, is_final_validation=True)

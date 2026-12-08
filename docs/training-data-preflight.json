@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "split_counts": {
+    "train": 2421,
+    "val": 280,
+    "style_test": 132
+  },
+  "total": 2833,
+  "all_images_decoded": true,
+  "export_hashes_match": true,
+  "exact_duplicates": 0,
+  "source_groups_cross_split": 0,
+  "imagefolder_loaded": true,
+  "image_transform": [
+    3,
+    512,
+    512
+  ],
+  "clip_token_shape": [
+    1,
+    77
+  ],
+  "captions_exceeding_77_tokens": {
+    "train": 10,
+    "val": 1
+  },
+  "caption_truncation_examples": [
+    {
+      "split": "train",
+      "tokens": 79,
+      "caption": "nui_anime_style, Storybook Anime Style, A small child with short black hair, a red-orange raincoat, and matching boots walks away along a winding pale path through hillside vegetable allotments. A high oblique view shows orderly green beds, large purple cabbages in ochre soil, scattered small houses, and distant trees beneath a pale cloudy spring sky."
+    },
+    {
+      "split": "train",
+      "tokens": 85,
+      "caption": "nui_anime_style, Storybook Anime Style, a brown-skinned boy with short blue hair stands facing a bright arched exit in a tiled station tunnel, with a brown cello case at his side. He wears a short-sleeved white shirt, orange suspenders, and ocher shorts, shown from behind with his lower legs cropped and metal handrails receding along pale tiled walls."
+    },
+    {
+      "split": "train",
+      "tokens": 80,
+      "caption": "nui_anime_style, Storybook Anime Style, A small white domed observatory with one warmly lit window stands on a bare lavender-blue mountain ridge. A luminous Milky Way arcs diagonally through the broad blue night sky, dotted with fine stars and a few bright star-shaped glints, above dark rolling hills and a single soft pink cloud near the horizon."
+    },
+    {
+      "split": "train",
+      "tokens": 104,
+      "caption": "nui_anime_style, Storybook Anime Style, A copper-braided traveler in a violet quilted cape and matching brimmed hat stands with their back to the viewer beside a vast frozen lake. Cream mittens, orange boots and a round green canteen contrast with pale lavender ice crossed by fine cracks. A tiny white fox sits in the distance beneath rose-colored mountains, a yellow dawn horizon and a broad blue sky with wispy pink clouds. An open landscape composition with the traveler at the lower left."
+    },
+    {
+      "split": "train",
+      "tokens": 118,
+      "caption": "nui_anime_style, Storybook Anime Style, A fair teenage boy with short mint-green hair waters flowering strawberry plants in a row of terracotta pots on a concrete apartment rooftop. Seen from behind, he wears a loose rose-pink shirt over a white undershirt, black shorts, white socks, and dark canvas sneakers, holding a silver metal watering can. Pale apartment buildings rise beyond a low parapet beneath an apricot sky with thin glowing clouds. Full-body rear three-quarter view with soft warm light, gentle linework, and a quiet everyday anime mood."
+    },
+    {
+      "split": "train",
+      "tokens": 93,
+      "caption": "nui_anime_style, Storybook Anime Style, An empty station waiting room with two tall arched windows streaked with rain. A lavender scarf hangs over the back of a pale-blue bench, while moss-green rubber boots and a folded coral umbrella rest on the gray floor beside a puddle reflecting a window. Railway tracks and yellow wildflowers are visible outside. Cool muted colors and soft overcast daylight give the painted interior a quiet, reflective mood."
+    },
+    {
+      "split": "train",
+      "tokens": 78,
+      "caption": "nui_anime_style, Storybook Anime Style, A small red diamond-shaped kite with a trailing tail is caught high in the branches of a tall leafless tree. Snow covers the empty schoolyard below, and a long low brick school building sits behind the tree beneath a pale blue and peach winter sky. The quiet wide composition leaves ample open sky around the branches."
+    },
+    {
+      "split": "train",
+      "tokens": 108,
+      "caption": "nui_anime_style, Storybook Anime Style, Two barefoot boys with brown skin and tightly curled dark hair fly a red diamond kite over shallow water on a vast salt flat. The older boy in a blue hooded jacket and tan shorts holds the curved string while the smaller boy in a cream sweatshirt and rust trousers raises his arms. Their full figures and towering cream clouds reflect in the water, with lilac mountains beneath a pale blue sky. A wide rear three-quarter view and softly painted textures convey a breezy, playful afternoon."
+    }
+  ],
+  "full_training_started": false,
+  "visual_review_scope": "All 17075 additional candidates screened; all 5481 first-pass survivors inspected at up to 512x360. Automatic captions are not a separate human-reviewed ground truth."
+}

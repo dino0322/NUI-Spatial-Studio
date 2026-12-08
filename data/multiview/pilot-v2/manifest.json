@@ -1,0 +1,22 @@
+{
+  "split_assignment": {
+    "eth3d/office": "train",
+    "eth3d/terrace": "train",
+    "eth3d/meadow": "test",
+    "hypersim/ai_001_001": "train",
+    "hypersim/ai_001_003": "val",
+    "hypersim/ai_001_004": "test",
+    "hypersim/ai_002_001": "train",
+    "hypersim/ai_003_001": "train",
+    "eth3d/courtyard": "train"
+  },
+  "counts": {
+    "train": 1293,
+    "val": 324,
+    "test": 303
+  },
+  "scene_disjoint": true,
+  "training_approved": false,
+  "parent": "pilot",
+  "note": "Only training expanded. Original held-out files preserved byte-for-byte."
+}

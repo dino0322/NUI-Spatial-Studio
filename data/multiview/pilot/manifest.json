@@ -1,0 +1,23 @@
+{
+  "split_assignment": {
+    "eth3d/office": "train",
+    "eth3d/terrace": "train",
+    "eth3d/meadow": "test",
+    "hypersim/ai_001_001": "train",
+    "hypersim/ai_001_003": "val",
+    "hypersim/ai_001_004": "test"
+  },
+  "counts": {
+    "train": 470,
+    "val": 324,
+    "test": 303
+  },
+  "scene_disjoint": true,
+  "training_approved": false,
+  "notes": [
+    "Internal pilot split, not official benchmark split.",
+    "Only geometry acceptance; not a guarantee of unseen-region photometric correctness.",
+    "New view-conditioned trainer and occlusion/target masks required; do not use train.sh full.",
+    "Only six scenes; insufficient to establish generalization."
+  ]
+}

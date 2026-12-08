@@ -1,0 +1,13 @@
+{
+  "step": 1000,
+  "loss": 0.232319176197052,
+  "elapsed_seconds": 223.49253658298403,
+  "validation": {
+    "baseline_hole_rgb_mae": 0.1675833720644867,
+    "model_hole_rgb_mae": 0.18979965670057286,
+    "model_hole_depth_absrel": 0.1214889099844444,
+    "baseline_hole_depth_absrel": 0.12527494497286776,
+    "pairs_evaluated": 324,
+    "metric_scope": "missing source projections only; per-pair mean"
+  }
+}

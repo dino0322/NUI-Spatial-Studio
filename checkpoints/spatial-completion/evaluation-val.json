@@ -1,0 +1,11 @@
+{
+  "model_hole_rgb_mae": 0.1684151988154576,
+  "baseline_hole_depth_absrel": 0.12527494497286776,
+  "model_hole_depth_absrel": 0.12286597947061154,
+  "baseline_hole_rgb_mae": 0.1675833720644867,
+  "pairs_evaluated": 324,
+  "metric_scope": "missing source projections only; per-pair mean",
+  "split": "val",
+  "checkpoint": "checkpoints/spatial-completion/best.pt",
+  "step": 100
+}

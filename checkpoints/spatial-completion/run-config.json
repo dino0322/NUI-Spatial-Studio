@@ -1,0 +1,18 @@
+{
+  "mode": "full",
+  "steps": 1000,
+  "resolution": 192,
+  "save_every": 100,
+  "eval_every": 100,
+  "eval_limit": null,
+  "checkpoint": null,
+  "output": null,
+  "allow_cpu": false,
+  "split": "val",
+  "device": "mps",
+  "total_steps": 1000,
+  "model": "view-conditioned RGB-D residual pilot",
+  "manifest_sha256": "db6b7474f6fefbd156e77a67bdb5214e647874b2864fabdf0447b1d9ba8ffd46",
+  "data_version": "rgbd-pilot-v1",
+  "production_applied": false
+}

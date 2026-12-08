@@ -1,0 +1,24 @@
+{
+  "new_frames": 338,
+  "new_geometry_pairs": 823,
+  "scenes": {
+    "hypersim/ai_002_001": {
+      "frames": 100,
+      "pairs": 324
+    },
+    "hypersim/ai_003_001": {
+      "frames": 200,
+      "pairs": 305
+    },
+    "eth3d/courtyard": {
+      "frames": 38,
+      "pairs": 194
+    }
+  },
+  "current_pilot_manifest_unchanged": true,
+  "new_training_not_started": true,
+  "notes": [
+    "Keep prior validation/test scenes held out.",
+    "Expand training via a separately versioned manifest after review; current checkpoint hash remains unchanged."
+  ]
+}

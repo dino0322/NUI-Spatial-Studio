@@ -1,0 +1,272 @@
+[
+  {
+    "source_id": "commons_151450873",
+    "split": "val",
+    "variant": "B0",
+    "settings": {
+      "seed": 42,
+      "strength": 0.45,
+      "steps": 30,
+      "control_scale": 0.85,
+      "lora_scale": 0.8,
+      "prompt": "nui_anime_style, Storybook Anime Style, detailed environment, soft colors"
+    },
+    "success": true,
+    "clip_style_cosine": 0.24627339839935303,
+    "dino_content_cosine": 0.42069870233535767,
+    "style_prompt": "storybook anime background, cel animation, soft pastel colors",
+    "depth": {
+      "spearman": 0.8600452449619039,
+      "aligned_mae": 335.9710411086523,
+      "scale": 1.185197200888403,
+      "shift": -134.70837908491808,
+      "valid_pixels": 196608
+    },
+    "depth_evaluator": "Intel/dpt-hybrid-midas",
+    "ply_bytes": null,
+    "seconds": 18.386583834013436,
+    "reconstruction_tested": false,
+    "multiview_metrics": null,
+    "multiview_note": "Not implemented: visibility-aware correspondence and calibrated renders required."
+  },
+  {
+    "source_id": "commons_151450873",
+    "split": "val",
+    "variant": "B1",
+    "settings": {
+      "seed": 42,
+      "strength": 0.45,
+      "steps": 30,
+      "control_scale": 0.85,
+      "lora_scale": 0.8,
+      "prompt": "nui_anime_style, Storybook Anime Style, detailed environment, soft colors"
+    },
+    "success": true,
+    "clip_style_cosine": 0.28287333250045776,
+    "dino_content_cosine": 0.3416075110435486,
+    "style_prompt": "storybook anime background, cel animation, soft pastel colors",
+    "depth": {
+      "spearman": 0.8385234179193207,
+      "aligned_mae": 383.67885196248193,
+      "scale": 1.6031991608150782,
+      "shift": -317.48893507470234,
+      "valid_pixels": 196608
+    },
+    "depth_evaluator": "Intel/dpt-hybrid-midas",
+    "ply_bytes": null,
+    "seconds": 13.396733250003308,
+    "reconstruction_tested": false,
+    "multiview_metrics": null,
+    "multiview_note": "Not implemented: visibility-aware correspondence and calibrated renders required."
+  },
+  {
+    "source_id": "commons_151450873",
+    "split": "val",
+    "variant": "P0",
+    "settings": {
+      "seed": 42,
+      "strength": 0.45,
+      "steps": 30,
+      "control_scale": 0.85,
+      "lora_scale": 0.8,
+      "prompt": "nui_anime_style, Storybook Anime Style, detailed environment, soft colors"
+    },
+    "success": true,
+    "clip_style_cosine": 0.2227303683757782,
+    "dino_content_cosine": 0.6377540826797485,
+    "style_prompt": "storybook anime background, cel animation, soft pastel colors",
+    "depth": {
+      "spearman": 0.9623318982963821,
+      "aligned_mae": 117.18676402443948,
+      "scale": 1.2022499484848825,
+      "shift": -105.58603308054661,
+      "valid_pixels": 196608
+    },
+    "depth_evaluator": "Intel/dpt-hybrid-midas",
+    "ply_bytes": null,
+    "seconds": 17.073774875025265,
+    "reconstruction_tested": false,
+    "multiview_metrics": null,
+    "multiview_note": "Not implemented: visibility-aware correspondence and calibrated renders required."
+  },
+  {
+    "source_id": "commons_120348694",
+    "split": "val",
+    "variant": "B0",
+    "settings": {
+      "seed": 42,
+      "strength": 0.45,
+      "steps": 30,
+      "control_scale": 0.85,
+      "lora_scale": 0.8,
+      "prompt": "nui_anime_style, Storybook Anime Style, detailed environment, soft colors"
+    },
+    "success": true,
+    "clip_style_cosine": 0.29381370544433594,
+    "dino_content_cosine": 0.21260938048362732,
+    "style_prompt": "storybook anime background, cel animation, soft pastel colors",
+    "depth": {
+      "spearman": 0.9362694430500179,
+      "aligned_mae": 162.70646688339593,
+      "scale": 1.2290320204195662,
+      "shift": -91.75496998023347,
+      "valid_pixels": 184320
+    },
+    "depth_evaluator": "Intel/dpt-hybrid-midas",
+    "ply_bytes": null,
+    "seconds": 14.41446216602344,
+    "reconstruction_tested": false,
+    "multiview_metrics": null,
+    "multiview_note": "Not implemented: visibility-aware correspondence and calibrated renders required."
+  },
+  {
+    "source_id": "commons_120348694",
+    "split": "val",
+    "variant": "B1",
+    "settings": {
+      "seed": 42,
+      "strength": 0.45,
+      "steps": 30,
+      "control_scale": 0.85,
+      "lora_scale": 0.8,
+      "prompt": "nui_anime_style, Storybook Anime Style, detailed environment, soft colors"
+    },
+    "success": true,
+    "clip_style_cosine": 0.27060630917549133,
+    "dino_content_cosine": 0.2757260203361511,
+    "style_prompt": "storybook anime background, cel animation, soft pastel colors",
+    "depth": {
+      "spearman": 0.9486102947475967,
+      "aligned_mae": 161.43669528056233,
+      "scale": 1.1661394489091583,
+      "shift": -20.91255812610434,
+      "valid_pixels": 184320
+    },
+    "depth_evaluator": "Intel/dpt-hybrid-midas",
+    "ply_bytes": null,
+    "seconds": 10.391096499981359,
+    "reconstruction_tested": false,
+    "multiview_metrics": null,
+    "multiview_note": "Not implemented: visibility-aware correspondence and calibrated renders required."
+  },
+  {
+    "source_id": "commons_120348694",
+    "split": "val",
+    "variant": "P0",
+    "settings": {
+      "seed": 42,
+      "strength": 0.45,
+      "steps": 30,
+      "control_scale": 0.85,
+      "lora_scale": 0.8,
+      "prompt": "nui_anime_style, Storybook Anime Style, detailed environment, soft colors"
+    },
+    "success": true,
+    "clip_style_cosine": 0.2709104120731354,
+    "dino_content_cosine": 0.5175788998603821,
+    "style_prompt": "storybook anime background, cel animation, soft pastel colors",
+    "depth": {
+      "spearman": 0.9732402939710341,
+      "aligned_mae": 94.76542720885496,
+      "scale": 1.0190441452276742,
+      "shift": 5.321791602088501,
+      "valid_pixels": 184320
+    },
+    "depth_evaluator": "Intel/dpt-hybrid-midas",
+    "ply_bytes": null,
+    "seconds": 14.423734624986537,
+    "reconstruction_tested": false,
+    "multiview_metrics": null,
+    "multiview_note": "Not implemented: visibility-aware correspondence and calibrated renders required."
+  },
+  {
+    "source_id": "commons_78701870",
+    "split": "val",
+    "variant": "B0",
+    "settings": {
+      "seed": 42,
+      "strength": 0.45,
+      "steps": 30,
+      "control_scale": 0.85,
+      "lora_scale": 0.8,
+      "prompt": "nui_anime_style, Storybook Anime Style, detailed environment, soft colors"
+    },
+    "success": true,
+    "clip_style_cosine": 0.24706324934959412,
+    "dino_content_cosine": 0.21727100014686584,
+    "style_prompt": "storybook anime background, cel animation, soft pastel colors",
+    "depth": {
+      "spearman": 0.9228754153919845,
+      "aligned_mae": 224.51130748378014,
+      "scale": 1.2769343383956007,
+      "shift": 76.2647117863069,
+      "valid_pixels": 172032
+    },
+    "depth_evaluator": "Intel/dpt-hybrid-midas",
+    "ply_bytes": null,
+    "seconds": 14.703050542040728,
+    "reconstruction_tested": false,
+    "multiview_metrics": null,
+    "multiview_note": "Not implemented: visibility-aware correspondence and calibrated renders required."
+  },
+  {
+    "source_id": "commons_78701870",
+    "split": "val",
+    "variant": "B1",
+    "settings": {
+      "seed": 42,
+      "strength": 0.45,
+      "steps": 30,
+      "control_scale": 0.85,
+      "lora_scale": 0.8,
+      "prompt": "nui_anime_style, Storybook Anime Style, detailed environment, soft colors"
+    },
+    "success": true,
+    "clip_style_cosine": 0.219977468252182,
+    "dino_content_cosine": 0.26430606842041016,
+    "style_prompt": "storybook anime background, cel animation, soft pastel colors",
+    "depth": {
+      "spearman": 0.9670155470642828,
+      "aligned_mae": 188.5671724987465,
+      "scale": 1.1849446394676495,
+      "shift": 167.1386718260277,
+      "valid_pixels": 172032
+    },
+    "depth_evaluator": "Intel/dpt-hybrid-midas",
+    "ply_bytes": null,
+    "seconds": 9.379792291962076,
+    "reconstruction_tested": false,
+    "multiview_metrics": null,
+    "multiview_note": "Not implemented: visibility-aware correspondence and calibrated renders required."
+  },
+  {
+    "source_id": "commons_78701870",
+    "split": "val",
+    "variant": "P0",
+    "settings": {
+      "seed": 42,
+      "strength": 0.45,
+      "steps": 30,
+      "control_scale": 0.85,
+      "lora_scale": 0.8,
+      "prompt": "nui_anime_style, Storybook Anime Style, detailed environment, soft colors"
+    },
+    "success": true,
+    "clip_style_cosine": 0.22920580208301544,
+    "dino_content_cosine": 0.4097922742366791,
+    "style_prompt": "storybook anime background, cel animation, soft pastel colors",
+    "depth": {
+      "spearman": 0.9764769101218232,
+      "aligned_mae": 93.67686646261515,
+      "scale": 1.061969911251893,
+      "shift": 61.25768053650426,
+      "valid_pixels": 172032
+    },
+    "depth_evaluator": "Intel/dpt-hybrid-midas",
+    "ply_bytes": null,
+    "seconds": 14.763782874972094,
+    "reconstruction_tested": false,
+    "multiview_metrics": null,
+    "multiview_note": "Not implemented: visibility-aware correspondence and calibrated renders required."
+  }
+]

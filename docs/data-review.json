@@ -1,0 +1,33 @@
+{
+  "source_downloads": 18200,
+  "initial_removed": 1125,
+  "full_review_count": 17075,
+  "first_pass_rejected": 11594,
+  "detail_review_count": 5481,
+  "detail_rejected": 2794,
+  "visual_pass_before_final_dedup": 2687,
+  "native_corner_rejections": 13,
+  "final_variant_duplicates_removed": 44,
+  "additional_approved": 2630,
+  "additional_rejected_and_deleted": 14445,
+  "pending_visual_reviews": 0,
+  "existing_approved_preserved": 203,
+  "total_approved": 2833,
+  "split_counts": {
+    "train": 2421,
+    "val": 280,
+    "style_test": 132
+  },
+  "additional_datasets": {
+    "anime-background-v1.1": 1226,
+    "anime-bg": 1404
+  },
+  "retained_source_bytes": 3696218511,
+  "freed_source_bytes_this_full_review": 19583179052,
+  "caption_sources": {
+    "caption corrected through AI image comparison": 24,
+    "upstream natural-language first sentence": 1217,
+    "local gemma3:4b, single-image 896px, automatic descriptive caption": 1389
+  },
+  "limitations": "AI contact-sheet suitability review, not exhaustive native-resolution pixel inspection. Captions generated or supplied automatically; no claim of per-caption human verification. Near-duplicate checks do not prove semantic uniqueness."
+}

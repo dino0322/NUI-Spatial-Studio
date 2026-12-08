@@ -1,0 +1,21 @@
+{
+  "data_dir": "/Users/son/Documents/Codex/2026-12-06/new-chat/outputs/NUI-Spatial-Studio/data/multiview/pilot-v2",
+  "init_from": "/Users/son/Documents/Codex/2026-12-06/new-chat/outputs/NUI-Spatial-Studio/checkpoints/spatial-completion/best.pt",
+  "lr": 3e-05,
+  "mode": "full",
+  "steps": 1000,
+  "resolution": 192,
+  "save_every": 100,
+  "eval_every": 100,
+  "eval_limit": null,
+  "checkpoint": null,
+  "output": "/Users/son/Documents/Codex/2026-12-06/new-chat/outputs/NUI-Spatial-Studio/checkpoints/spatial-completion-v2",
+  "allow_cpu": false,
+  "split": "val",
+  "device": "mps",
+  "total_steps": 1000,
+  "model": "view-conditioned RGB-D residual pilot",
+  "manifest_sha256": "715ebf87a23ec23edc08dfd74813b5ffbe6ea95d4e66e6c1cf83da282f730505",
+  "data_version": "rgbd-pilot-v1",
+  "production_applied": false
+}

@@ -1,0 +1,11 @@
+{
+  "model_hole_depth_absrel": 0.12297699141408099,
+  "baseline_hole_rgb_mae": 0.1675833720644867,
+  "model_hole_rgb_mae": 0.16793415407983608,
+  "baseline_hole_depth_absrel": 0.12527494497286776,
+  "pairs_evaluated": 324,
+  "metric_scope": "missing source projections only; per-pair mean",
+  "split": "val",
+  "checkpoint": "/Users/son/Documents/Codex/2026-12-06/new-chat/outputs/NUI-Spatial-Studio/checkpoints/spatial-completion-v2/best.pt",
+  "step": 100
+}

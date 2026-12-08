@@ -1,0 +1,65 @@
+{
+  "stable-diffusion-v1-5/stable-diffusion-v1-5": {
+    "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "path": "checkpoints/sd15",
+    "status": "complete",
+    "license": "creativeml-openrail-m",
+    "excluded_files": [
+      "v1-5-pruned-emaonly.safetensors",
+      "v1-5-pruned.safetensors"
+    ]
+  },
+  "lllyasviel/control_v11f1p_sd15_depth": {
+    "revision": "539f99181d33db39cf1af2e517cd8056785f0a87",
+    "path": "checkpoints/controlnet-depth",
+    "status": "complete",
+    "license": "openrail"
+  },
+  "depth-anything/Depth-Anything-V2-Small-hf": {
+    "revision": "5426e4f0f36572d16453bbda7a8389317b1bef99",
+    "path": "checkpoints/depth",
+    "status": "complete",
+    "license": "apache-2.0"
+  },
+  "neonforestmist/GPT_Storybook_Anime_Style_Images": {
+    "revision": "f8af6ebe1bcc2f6d31e5611052d36e0ab4b17185",
+    "path": "data/raw/public_style/storybook",
+    "status": "complete",
+    "license": "apache-2.0"
+  },
+  "stabilityai/stable-diffusion-xl-base-1.0": {
+    "revision": "462165984030d82259a11f4367a4eed129e94a7b",
+    "path": "checkpoints/teacher-sdxl",
+    "status": "complete",
+    "license": "openrail++"
+  },
+  "diffusers/controlnet-depth-sdxl-1.0": {
+    "revision": "17bb97973f29801224cd66f192c5ffacf82648b4",
+    "path": "checkpoints/teacher-controlnet",
+    "status": "complete",
+    "license": "openrail++"
+  },
+  "openai/clip-vit-base-patch32": {
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "path": "checkpoints/eval-clip",
+    "status": "complete",
+    "license": null
+  },
+  "facebook/dinov2-small": {
+    "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+    "path": "checkpoints/eval-dino",
+    "status": "complete",
+    "license": "apache-2.0"
+  },
+  "Intel/dpt-hybrid-midas": {
+    "revision": "11eaf7a1cf4bd70740697dbc216f98980c0aeb03",
+    "path": "checkpoints/eval-depth",
+    "status": "complete",
+    "license": "apache-2.0"
+  },
+  "alfredplpl/anime-with-caption-cc0": {
+    "status": "excluded_and_local_files_deleted",
+    "reason": "user_request",
+    "path": "data/raw/public_style/anime_cc0"
+  }
+}
